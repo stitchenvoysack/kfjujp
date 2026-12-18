@@ -1,0 +1,237 @@
+{
+  "nav": {
+    "markets": {
+      "label": "الأسواق",
+      "short": "الأسواق"
+    },
+    "watchlist": {
+      "label": "قائمة المتابعة",
+      "short": "المتابعة"
+    },
+    "analyze": {
+      "label": "التحليل",
+      "short": "التحليل"
+    },
+    "trade": {
+      "label": "التداول",
+      "short": "التداول"
+    },
+    "portfolio": {
+      "label": "المحفظة",
+      "short": "المحفظة"
+    },
+    "compare": {
+      "label": "المقارنة",
+      "short": "مقارنة"
+    },
+    "scheduler": {
+      "label": "الجدولة",
+      "short": "الجدولة"
+    },
+    "bot": {
+      "label": "وحدة تحكم البوت",
+      "short": "البوت"
+    },
+    "settings": {
+      "label": "الإعدادات",
+      "short": "الإعدادات"
+    },
+    "account": {
+      "label": "إعدادات الحساب",
+      "short": "الحساب"
+    }
+  },
+  "mainNav": "القائمة الرئيسية",
+  "more": "المزيد",
+  "lightMode": "الوضع الفاتح",
+  "darkMode": "الوضع الداكن",
+  "offline": "لا يستطيع MarketMyna الوصول إلى الخادم الآن. جارٍ إعادة الاتصال…",
+  "user": {
+    "title": "{{name}} · {{email}} - إعدادات الحساب",
+    "plan": "خطة {{plan}}"
+  },
+  "status": {
+    "api": {
+      "checking": "جارٍ فحص الواجهة",
+      "online": "الواجهة متصلة",
+      "offline": "الواجهة غير متصلة"
+    },
+    "schedule": {
+      "unknown": "الجدولة غير معروفة",
+      "active": "الجدولة مفعّلة",
+      "off": "الجدولة متوقفة"
+    },
+    "update": "يتوفر تحديث",
+    "updateFound": { "title": "تم العثور على تحديث", "release": "يتوفر MarketMyna {{version}}", "code": "يوجد رمز أحدث على GitHub", "view": "عرض" }
+  },
+  "area": {
+    "label": "القسم",
+    "trader": "المتداول",
+    "investor": "المستثمر",
+    "named": "قسم {{area}}",
+    "youAreIn": "أنت في واجهة {{area}}",
+    "switchTo": "الانتقال إلى واجهة {{area}}",
+    "switch": "تبديل",
+    "switched": "تم التبديل إلى عرض {{area}}",
+    "otherHint": "صفحات عرض {{area}}؛ فتح إحداها يبدّل إليه",
+    "opensIn": "{{page}} (يفتح عرض {{area}})"
+  },
+  "time": {
+    "never": "أبدًا",
+    "justNow": "الآن"
+  },
+  "live": {
+    "prices": "الأسعار: {{sources}}",
+    "live": "مباشر",
+    "noTrading": "لا تداول الآن",
+    "closed": "السوق مغلق",
+    "connecting": "جارٍ الاتصال…",
+    "updatedNow": "تم التحديث الآن",
+    "updatedAgo_zero": "تم التحديث الآن",
+    "updatedAgo_one": "تم التحديث قبل {{count}} ث",
+    "updatedAgo_two": "تم التحديث قبل {{count}} ث",
+    "updatedAgo_few": "تم التحديث قبل {{count}} ث",
+    "updatedAgo_many": "تم التحديث قبل {{count}} ث",
+    "updatedAgo_other": "تم التحديث قبل {{count}} ث",
+    "lastTraded": "آخر أسعار التداول"
+  },
+  "export": {
+    "button": "تصدير",
+    "nothing": "لا يوجد ما يُصدَّر بعد",
+    "failed": "فشل التصدير: {{error}}",
+    "hint": {
+      "xlsx": "ورقة لكل جدول",
+      "csv": "نص عادي لأي برنامج جداول",
+      "pdf": "منسّق للطباعة أو المشاركة"
+    }
+  },
+  "watch": {
+    "watch": "متابعة",
+    "watching": "قيد المتابعة",
+    "inList": "في قائمة متابعتك - انقر للتغيير",
+    "add": "أضف إلى قائمة المتابعة",
+    "addTo": "أضف {{symbol}} إلى…"
+  },
+  "go": {
+    "title": "انتقال إلى",
+    "placeholder": "اكتب صفحة أو عرضًا من الأسواق أو سهمًا",
+    "pages": "الصفحات",
+    "views": "عروض الأسواق",
+    "stocks": "الأسهم",
+    "none": "لا توجد نتائج",
+    "hint": "↑ ↓ للتنقل · Enter للفتح · Esc للإغلاق"
+  },
+  "board": {
+    "reset": "إعادة ترتيب البطاقات الافتراضي",
+    "drag": "اسحب لنقل هذه البطاقة",
+    "half": "نصف العرض",
+    "full": "العرض الكامل",
+    "expand": "توسيع",
+    "shrink": "العودة إلى الصفحة (Esc)",
+    "more": "المزيد",
+    "refresh": "تحميل من جديد",
+    "loadedNow": "تم التحميل الآن",
+    "loadedAgo_zero": "تم التحميل قبل {{count}} د",
+    "loadedAgo_one": "تم التحميل قبل {{count}} د",
+    "loadedAgo_two": "تم التحميل قبل {{count}} د",
+    "loadedAgo_few": "تم التحميل قبل {{count}} د",
+    "loadedAgo_many": "تم التحميل قبل {{count}} د",
+    "loadedAgo_other": "تم التحميل قبل {{count}} د",
+    "copy": "نسخ كنص",
+    "copied": "تم النسخ",
+    "copyFailed": "تعذّر النسخ",
+    "downloadImage": "تنزيل الصورة",
+    "copyImage": "نسخ الصورة",
+    "imageCopied": "تم نسخ الصورة - الصقها في محادثة",
+    "imageFailed": "تعذّر إنشاء الصورة: {{error}}",
+    "hide": "إخفاء البطاقة",
+    "show": "إظهار",
+    "showAll": "إظهار كل البطاقات",
+    "dragTab": "اسحب لنقل هذا التبويب",
+    "resetTabs": "إعادة ترتيب التبويبات الافتراضي",
+    "dragTip": "نصيحة: اسحب أي تبويب أو بطاقة من مقبضها لترتيب الصفحة كما تريد.",
+    "gotIt": "حسنًا",
+    "hiddenCount_zero": "بطاقات مخفية: {{count}}",
+    "hiddenCount_one": "بطاقات مخفية: {{count}}",
+    "hiddenCount_two": "بطاقات مخفية: {{count}}",
+    "hiddenCount_few": "بطاقات مخفية: {{count}}",
+    "hiddenCount_many": "بطاقات مخفية: {{count}}",
+    "hiddenCount_other": "بطاقات مخفية: {{count}}",
+    "format": { "xlsx": "Excel (.xlsx)", "csv": "CSV", "pdf": "PDF" }
+  },
+  "cards": {
+    "addButton": "إضافة بطاقة",
+    "addTitle": "إضافة بطاقة",
+    "editTitle": "تعديل البطاقة",
+    "addIntro": "أنشئ بطاقة بما تريد متابعته. تبقى على هذه اللوحة.",
+    "shelfHint": "اسحب بطاقة إلى اللوحة، أو انقر عليها لإضافتها في النهاية.",
+    "whatLabel": "ما تعرضه البطاقة",
+    "kind": { "list": "قائمة أسهم", "tiles": "مربعات أسهم", "stock": "بطاقة لسهم واحد" },
+    "kindHint": { "list": "جدول أسهم بالبيانات التي تختارها", "tiles": "مربع صغير لكل سهم", "stock": "أي بطاقة من التحليل لسهم تختاره" },
+    "whichStocks": "أي أسهم",
+    "source": { "portfolio": "المحفظة", "watchlist": "قائمة المتابعة", "pick": "اختيار أسهم" },
+    "noPortfolios": "لا توجد محفظة بعد. أنشئ واحدة في صفحة المحفظة.",
+    "noWatchlists": "لا توجد قائمة متابعة بعد.",
+    "searchStock": "ابحث عن سهم أو صندوق متداول أو عملة رقمية",
+    "removeStock": "إزالة {{symbol}}",
+    "details": "البيانات المعروضة",
+    "detailsHint": "تظهر الأعمدة بالترتيب الذي تختاره.",
+    "portfolioOnly": "للمحفظة فقط",
+    "stock": "السهم",
+    "change": "تغيير",
+    "whichCard": "أي بطاقة",
+    "name": "اسم البطاقة",
+    "add": "إضافة بطاقة",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "remove": "حذف البطاقة",
+    "edit": "تعديل البطاقة",
+    "myStocks": "أسهمي",
+    "fromPortfolio": "المحفظة: {{name}}",
+    "fromWatchlist": "قائمة المتابعة: {{name}}",
+    "fromPicked": "أسهم مختارة",
+    "count_zero": "عدد الأسهم: {{count}}",
+    "count_one": "عدد الأسهم: {{count}}",
+    "count_two": "عدد الأسهم: {{count}}",
+    "count_few": "عدد الأسهم: {{count}}",
+    "count_many": "عدد الأسهم: {{count}}",
+    "count_other": "عدد الأسهم: {{count}}",
+    "noStocks": "لا توجد أسهم هنا بعد.",
+    "mineEmpty": "أنشئ بطاقاتك الخاصة",
+    "mineEmptyHint": "تابع هنا محفظة أو قائمة متابعة أو أي أسهم بالبيانات التي تختارها. انقر على سهم لفتحه.",
+    "field": {
+      "price": "السعر",
+      "change_percent": "اليوم %",
+      "change": "تغير اليوم",
+      "shares": "عدد الأسهم",
+      "value": "القيمة",
+      "gain_percent": "الربح %",
+      "gain": "الربح",
+      "weight": "الوزن",
+      "range52": "نطاق 52 أسبوعًا",
+      "high_52w": "أعلى 52 أسبوعًا",
+      "low_52w": "أدنى 52 أسبوعًا",
+      "market_cap": "القيمة السوقية",
+      "sector": "القطاع",
+      "volume": "الحجم"
+    },
+    "pin": {
+      "chart": "مخطط السعر",
+      "activity": "نشاط التداول",
+      "sector": "القطاع",
+      "technical": "التحليل الفني",
+      "risk": "المخاطر",
+      "news": "الأخبار",
+      "fundamentals": "الأساسيات",
+      "meter": "مقياس التقييم",
+      "dcf": "قيمة DCF",
+      "peers": "النظراء",
+      "estimates": "تقديرات المحللين",
+      "dividends": "التوزيعات",
+      "earnings": "الأرباح",
+      "statements": "القوائم المالية",
+      "ethical": "الفحص الأخلاقي",
+      "mood": "المزاج الاجتماعي"
+    }
+  }
+}
